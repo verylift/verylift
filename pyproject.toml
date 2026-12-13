@@ -5,7 +5,7 @@ description = "very lift - strength training challenge platform"
 license = { file = "LICENSE" }
 requires-python = ">=3.12"
 dependencies = [
-    "django>=6.1.2,<7",
+    "django>=6.1.4,<7",
     "psycopg[binary]>=3.3.6",
     "django-environ>=0.11",
     "mozilla-django-oidc>=5.0.2",
